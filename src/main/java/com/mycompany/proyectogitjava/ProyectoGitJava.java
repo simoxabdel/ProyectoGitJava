@@ -11,11 +11,6 @@ package com.mycompany.proyectogitjava;
 public class ProyectoGitJava {
 
     public static void main(String[] args) {
- int resultado = sumar(4, 6);
-        System.out.println("La suma es: " + resultado);
-    }
-
-    public static int sumar(int a, int b) {
-        return a + b;
+        System.out.println("Hola desde MAIN en NetBeans!");
     }
 }
